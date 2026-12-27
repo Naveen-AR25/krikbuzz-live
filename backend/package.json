@@ -1,0 +1,23 @@
+{
+  "name": "krikbuzz-live-backend",
+  "version": "1.0.0",
+  "description": "Production-ready real-time cricket live scoring, prediction, chat moderation, and grounded AI Q&A backend for Krikbuzz Live.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@google/genai": "^2.4.0",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "ws": "^8.18.0"
+  }
+}
