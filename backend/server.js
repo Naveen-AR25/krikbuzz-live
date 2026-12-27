@@ -52,7 +52,7 @@ export async function startStandaloneServer() {
   await initStore();
 
   const app = express();
-  app.set('trust proxy', 1);
+  app.use(cors({ origin: '*' }));
   mountKrikbuzzRoutes(app);
 
   // Friendly root response for quick Render health checks
