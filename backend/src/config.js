@@ -20,6 +20,7 @@ function parseOrigins(raw) {
     'http://127.0.0.1:3000',
     'http://localhost:5173',
     'http://127.0.0.1:5173',
+    'https://krikbuzz-live-eight-iota.vercel.app/'
   ];
   if (process.env.APP_URL) {
     defaults.push(process.env.APP_URL.replace(/\/+$/, ''));
